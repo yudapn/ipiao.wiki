@@ -12,7 +12,7 @@ app接口
 
 * 请求地址
 ```
-/api/mobile/city.php
+/api/app/city.php
 ```
 * 请求参数
 ```
@@ -31,7 +31,7 @@ app接口
 
 * 请求地址
 ```
-/api/mobile/gps.php
+/api/app/gps.php
 ```
 * 请求参数
 ```
