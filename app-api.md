@@ -18,7 +18,7 @@ app应用通过HTTP方式向服务器发起请求（支持POST和GET），发送
 ```
 /api/mobile/app.php
 ```
-* 请求参数
+* 请求参数req的值
 ```
 {"v":"1.0","o":"android","t":"1457018312","an":"ipiao","av":"1.0.0","lu":"0","lt":"","args":{}}
 ```
@@ -56,10 +56,7 @@ args 是各接口定义的参数(arguments)，若不需要参数就传空对象�
 ```
 * 返回数据
 ```
-{
-    "code": 200,
-    "message": "success"
-}
+{"code":"200","message":"成功","data":{"city_list":[]}}
 ```
 
 根据经纬度获取地区信息
@@ -75,8 +72,5 @@ long=113.2759952545166&lat=23.117055306224895
 ```
 * 返回数据
 ```
-{
-    "code": 200,
-    "message": "success"
-}
+{"code":"200","message":"成功","data":{"gps_info":{}}}
 ```
