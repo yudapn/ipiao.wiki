@@ -72,5 +72,12 @@ GET /api/app/city.php?req=%7B%22v%22%3A%221.0%22%2C%22o%22%3A%22android%22%2C%22
 ```
 * 返回数据
 ```
-{"code":"200","message":"成功","result":{"city_list":[],"location_info":{}}}
+{
+    "code": "200",
+    "message": "成功",
+    "result": {
+        "city_list": [],
+        "location_info": {}
+    }
+}
 ```
