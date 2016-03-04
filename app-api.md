@@ -31,7 +31,7 @@ args 是各接口定义的请求参数(arguments)，若不需要参数就传空�
 ```
 * 返回数据
 ```
-{"code":"200","message": "成功","result":{}}
+{"code":"200","message":"成功","runtime":"0.120","result":{}}
 
 200 成功  
 400 协议有误  
@@ -73,6 +73,7 @@ GET /api/app/city.php?req=%7B%22v%22%3A%221.0%22%2C%22o%22%3A%22android%22%2C%22
 {
     "code": "200",
     "message": "成功",
+    "runtime":"0.120",
     "result": {
         "city_list": [],
         "location_info": {}
