@@ -71,9 +71,41 @@ GET /api/app/city.php?req=%7B%22v%22%3A%221.0%22%2C%22o%22%3A%22android%22%2C%22
 {
     "code": "200",
     "message": "成功",
-    "runtime":"0.120",
+    "runtime": "0.067",
     "result": {
-        "city_list": [],
+        "hot_city": [
+            {
+                "id": "1901",
+                "name": "广州",
+                "character": "G"
+            },
+            {
+                "id": "1903",
+                "name": "深圳",
+                "character": "S"
+            }
+        ],
+        "city_character": {
+            "A": [
+                {
+                    "id": "1208",
+                    "name": "安庆",
+                    "character": "A"
+                }
+            ],
+            "B": [
+                {
+                    "id": "1516",
+                    "name": "滨州",
+                    "character": "B"
+                },
+                {
+                    "id": "1",
+                    "name": "北京",
+                    "character": "B"
+                }
+            ]
+        }
     }
 }
 ```
