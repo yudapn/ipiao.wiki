@@ -1,6 +1,7 @@
 #APP接口
 
 1. [通讯协议](#通讯协议)
+1. [界面路由协议](#界面路由协议)
 1. [首页](#首页)
     1. [获取开通的城市列表](#获取开通的城市列表)
 
@@ -50,6 +51,25 @@ req : {"v":"1.0","o":"android","t":"1457018312","an":"ipiao","av":"1.0.0","ci":"
 ```
 GET方式：
 GET /api/app/city.php?req=%7B%22v%22%3A%221.0%22%2C%22o%22%3A%22android%22%2C%22t%22%3A%221457018312%22%2C%22an%22%3A%22ipiao%22%2C%22av%22%3A%221.0.0%22%2C%22ci%22%3A%22%22%2C%22lu%22%3A%220%22%2C%22lt%22%3A%22%22%2C%22args%22%3A%7B%7D%7D
+```
+
+##界面路由协议
+
+* APP形式
+```
+ipiao://goto?type=inner_app&pcode=movie_detail&aid=162396
+
+inner_app 内部APP
+outer_app 外部APP
+```
+
+* 网页形式
+```
+ipiao://goto?type=inner_web&showtitle=1&url=http%3A%2F%2Fm.ipiao.com%2Fmovie_detail.php%3Faid%3D162396%26cid%3D1901
+
+inner_web 内部网页
+outer_web 外部网页
+showtitle 关于头部的显示参数，1显示头部、2不显示头部
 ```
 
 ## 首页
