@@ -58,6 +58,7 @@ GET /api/app/city.php?req=%7B%22v%22%3A%221.0%22%2C%22o%22%3A%22android%22%2C%22
 * APP形式
 ```
 ipiao://goto?type=inner_app&pcode=movie_detail&aid=162396
+ipiao://goto?type=inner_app&pid=movie_seat&seq_no=TXPC1457175601000052401
 
 inner_app 内部APP
 outer_app 外部APP
