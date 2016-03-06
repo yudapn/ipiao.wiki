@@ -27,7 +27,7 @@ an 表示app的名称(app_name)，与服务器约定，例如：“ipiao”，�
 av 表示app的版本号(app_version)，例如：“1.0.0”，必须传递；  
 ci 表示当前城市ID(city_id)，若没有就传空字符串“”，必须传递；  
 lu 表示登录的用户ID(login_user_id)，若没有登录就传“0”或空字符串“”，必须传递；  
-lt 表示登录的标志token(login_token)，若没有登录就传空字符串“”，必须传递；  
+lt 表示登录的标志token(login_token)，指原登录接口返回的auth，若没有登录就传空字符串“”，必须传递；  
 args 是各接口定义的请求参数(arguments)，若不需要参数就传空对象“{}”，必须传递；
 ```
 * 返回数据
