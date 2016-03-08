@@ -70,16 +70,16 @@ GET /api/app/city.php?req=%7B%22v%22%3A%221.0%22%2C%22o%22%3A%22android%22%2C%22
 ipiao://goto?type=inner_app&pcode=movie_detail&aid=162396
 ipiao://goto?type=inner_app&pcode=movie_seat&seq_no=TXPC1457175601000052401
 
-inner_app 内部APP
-outer_app 外部APP
+inner_app 内部APP，APP本身的界面
+outer_app 外部APP，用于调起其他APP的界面
 ```
 
 * 网页形式
 ```
 ipiao://goto?type=inner_web&showtitle=1&url=http%3A%2F%2Fm.ipiao.com%2Fmovie_detail.php%3Faid%3D162396%26cid%3D1901
 
-inner_web 内部网页
-outer_web 外部网页
+inner_web 内部网页，例如：嵌在内部的WebView
+outer_web 外部网页，例如：微信右上角的“在浏览器中打开”
 showtitle 关于头部的显示参数，1显示头部、2不显示头部
 ```
 
