@@ -58,12 +58,12 @@ args 是各接口定义的请求参数(arguments)，若不需要参数就传空�
 ```
 POST方式：
 POST /api/app/city.php
-req : {"v":"1.0","o":"android","t":"1457018312","an":"ipiao","av":"1.0.0","ci":"","lu":"0","lt":"","args":{}}
+req : {"v":"1.0","o":"android","t":"1457018312","an":"ipiao","av":"1.0.0","ci":"","lu":"0","lt":"","args":{"op": "home"}}
 ```
 
 ```
 GET方式：
-GET /api/app/city.php?req=%7B%22v%22%3A%221.0%22%2C%22o%22%3A%22android%22%2C%22t%22%3A%221457018312%22%2C%22an%22%3A%22ipiao%22%2C%22av%22%3A%221.0.0%22%2C%22ci%22%3A%22%22%2C%22lu%22%3A%220%22%2C%22lt%22%3A%22%22%2C%22args%22%3A%7B%7D%7D
+GET /api/app/city.php?req=%7B%22v%22%3A%221.0%22%2C%22o%22%3A%22android%22%2C%22t%22%3A%221457018312%22%2C%22an%22%3A%22ipiao%22%2C%22av%22%3A%221.0.0%22%2C%22ci%22%3A%22%22%2C%22lu%22%3A%220%22%2C%22lt%22%3A%22%22%2C%22args%22%3A%7B%22op%22%3A+%22home%22%7D%7D
 ```
 
 ##界面路由协议
