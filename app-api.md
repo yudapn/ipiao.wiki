@@ -100,10 +100,12 @@ showtitle 关于头部的显示参数，1显示头部、2不显示头部
     * 首页 ipiao://goto?type=inner_app&pcode=index
     * 电影列表页 ipiao://goto?type=inner_app&pcode=movie_list
     * 电影详情页 ipiao://goto?type=inner_app&pcode=movie_detail&aid=1
-    * 演唱会列表页 ipiao://goto?type=inner_app&pcode=concert_list&type_id=11
+    * 演唱会列表页 ipiao://goto?type=inner_app&pcode=concert_list&category=show
     * 演唱会详情页 ipiao://goto?type=inner_app&pcode=concert_detail&aid=2
-    * 门票列表页 ipiao://goto?type=inner_app&pcode=ticket_list
-    * 门票详情页 ipiao://goto?type=inner_app&pcode=ticket_detail&aid=3
+    * 门票列表页 ipiao://goto?type=inner_app&pcode=concert_list&category=menpiao
+    * 门票详情页 ipiao://goto?type=inner_app&pcode=concert_detail&aid=3
+    * 体育赛事列表页 ipiao://goto?type=inner_app&pcode=concert_list&category=sport
+    * 体育赛事详情页 ipiao://goto?type=inner_app&pcode=concert_detail&aid=3
     * 酒店列表页 ipiao://goto?type=inner_app&pcode=hotel_list
     * 酒店详情页 ipiao://goto?type=inner_app&pcode=hotel_detail&aid=4
 
